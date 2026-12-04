@@ -11,7 +11,7 @@ import java.util.concurrent.atomic.AtomicLong;
 
 @Service
 public class MenuService {
-
+// add a comment
     private final Map<Long, MenuItem> menuItems = new HashMap<>();
     private final AtomicLong idCounter = new AtomicLong(1);
 
